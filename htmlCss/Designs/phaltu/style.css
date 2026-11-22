@@ -1,0 +1,96 @@
+@font-face {
+    font-family: 'Eightiescomeback';
+    src: url(phont.OTF) format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Eightiescomeback;
+}
+
+body{
+    background-color: black;
+}
+
+
+.container{
+    height: 600px;
+    width: 600px;
+    background-color: #FF6634;
+    padding: 80px 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.inner-container{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    background-color: #F9F2DF;
+    padding: 15px;
+}
+
+.nav-bar h1 {
+    width: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    
+}
+
+.nav-bar button{
+    background-color: #FF6634;
+    color: white;
+    padding: 5px 7px;
+    border-radius: 15px;
+    border: none;
+    position: absolute;
+    top: 23px;
+    right: 21px;
+
+}
+
+.section1{
+    width: 350px;
+    text-align: center;
+    margin: 30px auto;
+
+}
+
+.section1 h1{
+    font-size: 40px;
+    font-weight: 600;
+}
+.section1 h4{
+    width: 60%;
+    font-size: 10px;
+    font-weight: 400;
+    margin: 20px auto;
+}
+
+.footer{
+    position: absolute;
+    height: 40px;
+    bottom: 0px;
+}
+
+.footer p{
+    font-size: 10px;
+}
+
+.footer img{
+    width: 200px;
+    position: absolute;
+    bottom: 10px;
+    left: 130px;
+}
+
+.o-color{
+    color: #FF6634;
+}

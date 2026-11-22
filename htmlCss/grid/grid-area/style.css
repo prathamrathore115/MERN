@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+.hero{
+    background: linear-gradient(to bottom right, wheat, burlywood,tan, rgb(132, 132, 132));
+    display: grid;
+    grid-template-areas: "header header header" 
+                         "sidebar maincontent maincontent"
+                         "footer footer footer";
+
+    height: 100vh;
+    width: 100%;
+    gap: 20px;
+}
+
+.hero *{
+    background-color: rgba(255, 255, 255, 0.453);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+}
+
+header{
+    grid-area: header;
+}
+
+.sidebar{
+    grid-area: sidebar;
+}
+.main-content{
+    grid-area: maincontent;
+}
+
+footer{
+    grid-area: footer;
+}

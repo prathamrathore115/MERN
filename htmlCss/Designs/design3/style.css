@@ -1,0 +1,186 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* border: 1px solid black; */
+     font-family: "Montserrat", sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+}
+
+.header{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.header div:nth-child(2){
+    width: 38%;
+    font-size: 16px;
+    font-weight: 400;
+}  
+
+.section1{
+    margin-top: 60px;
+    /* border: 2ps solid black; */
+}
+.cards{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    /* height: 80vh; */
+    justify-content: space-around;
+}
+.boxes{
+    width: 300px;
+    height: 300px;
+    border-radius: 35px;
+}
+
+.box1{
+    background-color: black;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.box1 p{
+    color: white;
+    font-size: 20px;
+}
+
+.box1 > *{
+    margin: 6px;
+}
+
+.span-color{
+    color: #627486;
+}
+
+.slider{
+    width: 60px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: #3AACFD;
+}
+
+.box2{
+    /* background-image: url(https://www.orchidsinternationalschool.com/_next/image?url=https%3A%2F%2Fcdn-cms.orchidsinternationalschool.com%2Fmedia%2Fblog%2FFootball%20Players.jpg&w=1920&q=75);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; */
+
+    background: linear-gradient(#0164C2, #5EB6F1);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box2 > button{
+    /* height: 10%; */
+    padding: 10px;
+    width: 80%;
+    border-radius: 18px;
+
+    background-color: rgba(255, 255, 255, 0.545);
+    border: none;
+    color: white;
+
+
+}
+
+.box3{
+    background-color: #F7F8FC;
+    padding: 40px;
+}
+.box3 > *{
+    margin: 6px;
+}
+.box3 h1{ 
+    font-size: 50px;
+    font-weight: 400;
+}
+
+.box3-p1{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.box3-p2{
+    font-size: 12px;
+}
+
+.box3 img{
+    margin-top: 10px;
+}
+
+.footer{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    /* border: 2px solid black; */
+    margin: auto;
+    margin-top: 40px;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.footer-divs{
+    display: flex;
+    width: 90%;
+    justify-content: space-around;
+    margin-top: 25px;
+}
+
+.footer-divs > div{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-divs > div > *{
+    margin: 10px;
+}
+
+.ratings-divs{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.ratings-divs p{
+    font-size: 14px;
+    
+    width: 10%;
+}
+
+.circle-div{
+    display: flex;
+    /* justify-content: space-around; */
+    gap: 2px;
+    width: 55%;
+}
+
+.circles{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #34B6F7;
+}
+
+

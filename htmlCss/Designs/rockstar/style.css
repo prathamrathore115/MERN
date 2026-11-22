@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    background-color: black;
+}
+
+.hero{
+    height: 90vh;
+    width: 100%;
+    position: relative;
+    background-image: url(https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/3jFyJ9lHhtxICL2fns43K4/f70270c3f379811a22d25440ca8e0ea8/3jFyJ9lHhtxICL2fns43K4.jpg?w=3840&amp;fm=webp);
+    background-position: center;
+    background-size: 150%;
+    background-repeat: no-repeat;
+    box-shadow: 0px 0px 200px 60px black inset;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px;
+    animation: back 5s infinite alternate ;
+
+    /* filter: drop-shadow(100px 100px 100px black); */
+}
+
+@keyframes back {
+    0% {
+        background-position: left;
+    }
+    100% {
+        background-position: right;
+    }
+}
+
+.hero-bottom{
+    /* justify-self: flex-end; */
+    width: 100%;
+    display: flex;
+    color:  white;
+    font-family: Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 0px 200px;
+    gap: 40px;
+}
+
+.hero-bottom > div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 55%;
+    /* border: 2px solid white; */
+}
+
+.hero-bottom > div > h2{
+    font-size: 18px;
+}
+.hero-bottom > div > h1{
+    font-size: 40px;
+}
+
+.hero-bottom > div > div {
+    /* padding: 15px;
+    border-radius: 40px; */
+    display: flex;
+    gap: 20px;
+}
+.hero-bottom > div > div button{
+    padding: 15px 30px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.hero-bottom > div > div button:first-child{
+   background-color: #E1CD89;
+   color:  black;
+   font-weight: bold;
+   font-size: 16px;
+   border: none;
+}
+.hero-bottom > div > div button:nth-child(2){
+   background-color: transparent;
+   color:  white;
+   border: 2px solid white;
+   font-weight: bold;
+   font-size: 16px;
+}
+
+nav{
+    position: sticky;
+    top: 0;
+    display: flex;
+    width: 100%;
+    /* border: 2px solid black; */
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    /* background-color: rgba(0, 0, 0, 0.251); */
+}
+
+.logo{
+    width: 40px;
+    color: white;
+}
+
+.nav-tags{
+    display: flex;
+    /* gap: 12px; */
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.nav-tags p{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    font-family: Helvetica, sans-serif;
+    font-weight: bold;
+    color: white;
+    /* border: 2px solid white; */
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: background-color .5s ease;
+    cursor: pointer;
+}
+
+.nav-tags p:hover{
+    background-color: rgba(255, 255, 255, 0.258);
+    /* backdrop-filter: blur(10px); */
+}
+
+.nav-right-tags{
+    display: flex;
+    gap: 10px;
+}
+
+.cmn-nav-btns{
+    /* padding: 10px; */
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: none;
+    color: white;
+    transition: background-color .5s ease;
+    cursor: pointer;
+}
+.cmn-nav-btns:hover{
+    background-color: rgba(255, 255, 255, 0.349);
+}
+.nav-right-tags button:first-child{
+    padding: 8px 15px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    font-weight: bold;
+    font-family: Helvetica, sans-serif;
+    transition: background-color .5s ease;
+    cursor: pointer;
+}
+.nav-right-tags button:first-child:hover{
+    background-color: rgba(133, 133, 133, 0.468);
+}
+
+
+.temp{
+    height: 100vh;
+}

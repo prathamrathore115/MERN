@@ -1,0 +1,400 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+button{
+  cursor: pointer;
+}
+
+.hero {
+  height: 100vh;
+  width: 100%;
+  background: url(image.png);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  gap: 60px;
+}
+
+.nav-bar,
+.nav-bar div {
+  display: flex;
+  align-items: center;
+}
+
+.nav-bar {
+  /* padding: 40px; */
+  color: white;
+  justify-content: space-between;
+}
+
+.logo-container {
+  gap: 20px;
+}
+
+.tags {
+  gap: 25px;
+}
+
+.logo {
+  width: 60px;
+  border-radius: 50%;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 40%;
+  color: wheat;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+}
+
+.hero-content p {
+  font-size: 25px;
+  color: white;
+}
+
+.hero-content div button {
+  border: none;
+  border-radius: 30px;
+  padding: 20px;
+  height: 50px;
+  color: white;
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black,
+    black,
+    black,
+    transparent
+  );
+  /* border: 1px solid #ccc; */
+
+  /* box-shadow: 0px 0px 10px 0px white; */
+}
+
+.hero-content div button:first-child {
+  background-color: #749171;
+}
+.hero-content div button:nth-child(2) {
+  background-color: #b77e5b;
+}
+
+.section {
+  /* height: 100vh; */
+  background: url(https://thumb.photo-ac.com/13/139e0da5bf244f0b991087142feb5860_t.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px;
+}
+
+.cards-grid-box {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  /* overflow: hidden; */
+}
+
+.card {
+  mask-image:
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 0 L100 25 V75 L50 100 L0 75 V25 Z" fill="black"/></svg>'),
+    linear-gradient(to right, transparent, black, transparent);
+  mask-size: cover;
+  mask-repeat: no-repeat;
+  mask-position: center;
+
+  justify-self: center;
+  width: 400px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+  color: white;
+  gap: 20px;
+  transition: transform 0.5s ease;
+}
+
+.card:hover {
+  transform: scale(1.3);
+  z-index: 2;
+}
+
+.card h1 {
+  color: wheat;
+  font-size: 40px;
+}
+
+.card p {
+  width: 80%;
+  text-align: center;
+  font-size: 20px;
+}
+
+.card:first-child {
+  border-radius: 10px;
+  background: linear-gradient(to bottom right, #1f464e, #396e7c, #1f464e);
+  box-shadow: 0px 0px 50px 0px black inset;
+}
+.card:nth-child(2) {
+  border-radius: 10px;
+  background: linear-gradient(to bottom right, #6a8664, #9abb8f, #6a8664);
+  box-shadow: 0px 0px 50px 0px black inset;
+}
+.card:nth-child(3) {
+  border-radius: 10px;
+  background: linear-gradient(to bottom right, #aa6845, #c58965, #aa6845);
+  box-shadow: 0px 0px 50px 0px black inset;
+}
+.card:nth-child(4) {
+  border-radius: 10px;
+  background: linear-gradient(to bottom right, #80804a, #9b9352, #80804a);
+  box-shadow: 0px 0px 50px 0px black inset;
+}
+.card:nth-child(5) {
+  border-radius: 10px;
+  background: linear-gradient(to bottom right, #7a9885, #a2bea7, #7a9885);
+  box-shadow: 0px 0px 50px 0px black inset;
+}
+.card:nth-child(6) {
+  border-radius: 10px;
+  background: linear-gradient(to bottom right, #d0af84, #e5cfaa, #d0af84);
+  box-shadow: 0px 0px 50px 0px black inset;
+}
+.card:nth-child(6) h1 {
+  color: grey;
+}
+
+.section > div:first-child {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.section > div:first-child h1 {
+  font-size: 60px;
+  color: rgb(60, 60, 60);
+}
+.section > div:first-child h2 {
+  font-size: 20px;
+  color: rgb(60, 60, 60);
+}
+
+.section2 {
+  background: url(https://thumb.photo-ac.com/13/139e0da5bf244f0b991087142feb5860_t.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px;
+}
+
+.section2 > div:first-child {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.section2 > div:first-child h1 {
+  font-size: 60px;
+  color: rgb(60, 60, 60);
+}
+.section2 > div:first-child h2 {
+  font-size: 20px;
+  color: rgb(60, 60, 60);
+}
+
+.section2 .cards-grid-box .card {
+  -webkit-mask-image: url(mask.svg);
+  mask-image: url(mask.svg);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  mask-size: cover;
+  -webkit-mask-size: cover;
+}
+
+.section2 > .cards-grid-box > .card:first-child {
+  background: url(https://img.freepik.com/free-photo/vertical-shot-dried-cow-parsley-field-with-blurry-background_181624-35370.jpg?semt=ais_rp_progressive&w=740&q=80);
+  background-position: center;
+}
+.section2 > .cards-grid-box > .card:nth-child(2) {
+  background: url(https://i.pinimg.com/236x/1a/b1/a7/1ab1a7a04d03d592ec7a18899270ff59.jpg);
+  background-position: center;
+}
+.section2 > .cards-grid-box > .card:nth-child(3) {
+  background: url(https://wallpapers.com/images/featured/stars-aesthetic-tumblr-qvd0tx1myks2l1n4.jpg);
+  background-position: center;
+}
+.section2 > .cards-grid-box > .card:nth-child(4) {
+  background: url(https://images.squarespace-cdn.com/content/v1/63dde481bbabc6724d988548/2562c200-01c9-4b51-a2dd-0311b8e736ba/0.jfif);
+  background-position: center;
+}
+.section2 > .cards-grid-box > .card:nth-child(5) {
+  background: url(https://images.unsplash.com/photo-1719057572864-e61f5204f2ee?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bmlnaHQlMjBhZXN0aGV0aWN8ZW58MHx8MHx8fDA%3D);
+  background-position: center;
+}
+.section2 > .cards-grid-box > .card:nth-child(6) {
+  background: url(https://www.giffywalls.in/cdn/shop/files/alluring-dust-aesthetic-art-wallpaper-1546928.jpg?v=1771625783&width=1946);
+  background-position: center;
+}
+
+.section3 {
+  background: url(https://thumb.photo-ac.com/13/139e0da5bf244f0b991087142feb5860_t.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 40px;
+  height: 100vh;
+  position: relative;
+}
+
+.section3 > .cards-grid-box {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+  /* overflow: hidden; */
+}
+
+.section3 > div:first-child {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.section3 > div:first-child h1 {
+  font-size: 60px;
+  color: rgb(60, 60, 60);
+}
+.section3 > div:first-child h2 {
+  font-size: 20px;
+  color: rgb(60, 60, 60);
+}
+
+.section3 .cards-grid-box .card {
+  -webkit-mask-image: url(leaf-1.svg);
+  mask-image: url(leaf-1.svg);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  mask-size: cover;
+  -webkit-mask-size: cover;
+  width: 650px;
+  position: absolute;
+  transition: scale 0.5s ease;
+}
+.section3 .cards-grid-box .card:hover {
+  scale: 1.2;
+}
+.section3 .cards-grid-box .card:first-child {
+  /* transform: translate(-400px); */
+  animation: leaf1 infinite 8s linear;
+}
+.section3 .cards-grid-box .card:nth-child(2) {
+  /* transform: translate(-400px); */
+  animation: leaf2 infinite 8s linear;
+}
+.section3 .cards-grid-box .card:nth-child(3) {
+  /* transform: translate(-400px); */
+  animation: leaf3 infinite 8s linear;
+}
+
+@keyframes leaf1 {
+  0% {
+    transform: translate(-100px, 100px);
+  }
+  25% {
+    transform: translate(-200px, 200px);
+  }
+  50% {
+    transform: translate(-400px, 400px);
+  }
+  75% {
+    transform: translate(-200px, 200px);
+  }
+  100% {
+    transform: translate(-100px, 100px);
+  }
+}
+@keyframes leaf2 {
+  0% {
+    transform: translate(0px, 100px);
+  }
+  25% {
+    transform: translate(0px, 200px);
+  }
+  50% {
+    transform: translate(0px, 400px);
+  }
+  75% {
+    transform: translate(0px, 200px);
+  }
+  100% {
+    transform: translate(0px, 100px);
+  }
+}
+@keyframes leaf3 {
+  0% {
+    transform: translate(100px, 100px);
+  }
+  25% {
+    transform: translate(200px, 200px);
+  }
+  50% {
+    transform: translate(400px, 400px);
+  }
+  75% {
+    transform: translate(200px, 200px);
+  }
+  100% {
+    transform: translate(100px, 100px);
+  }
+}
+
+.footer {
+  background: url(https://thumb.photo-ac.com/13/139e0da5bf244f0b991087142feb5860_t.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 40px;
+  /* height: 100vh; */
+  display: flex;
+  justify-content: space-between;
+}

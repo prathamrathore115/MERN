@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+.grid-box{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* grid-template-rows: 1fr 1fr; */
+    width: 100%;
+    height: 100vh;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9APxkj0xClmrU3PpMZglHQkx446nQPG6lA&s);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    gap: 20px;
+    padding: 40px;
+}   
+
+.grid-box div{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    background-color: rgba(255, 255, 255, 0.351);
+    backdrop-filter: blur(10px);
+}
+
+.grid-box div:first-child{
+    grid-column: 1/4;
+}
+.grid-box div:last-child{
+    grid-column: 2/4;
+}

@@ -1,0 +1,71 @@
+@font-face {
+    font-family: 'Eightiescomeback';
+    src: url(phont.OTF) format('opentype');
+    font-style: normal;
+    font-display: swap;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Eightiescomeback;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+}
+
+.nav-bar{
+    position: fixed;
+    top: 0;
+    display: flex;
+    height: 10%;
+    width: 100%;
+    /* background-color: red; */
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 4px solid black;
+    padding: 15px;
+}
+
+.nav-bar h1{
+    font-weight: bolder;
+}
+
+.tags{
+    display: flex;
+    height: 100%;
+    width: 35%;
+    /* background-color: burlywood; */
+    align-items: center;
+    justify-content: space-around;
+}
+
+.tags p {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.mid-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 200px;
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.mid-section-inner-box{
+    width: 100%;
+    height: 370px;
+    background-color: gray;
+    margin-top: 10px
+}
+
+.mid-section-inner-box img{
+    height: 100%;
+    width: 100%;
+}
